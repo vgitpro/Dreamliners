@@ -106,7 +106,6 @@ a#navbarDropdown.nav-link.text-dark.fw-bold.dropdown-toggle::after {
 }
 
 .container {
-    height: 10vh;
     background-color: #F8F9FA;
 }
 
