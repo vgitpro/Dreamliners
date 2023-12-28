@@ -113,7 +113,7 @@ a#navbarDropdown.nav-link.text-dark.fw-bold.dropdown-toggle::after {
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 110vh;
+    height: 130vh;
     width: 100vw;
 }
 
