@@ -56,6 +56,9 @@
             <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
             <button class="btn btn-outline-warning m-2" data-bs-toggle="modal" data-bs-target="#registerModal">Register</button>
           </div>
+          <div id="welcomeMessage" style="display: none;">
+            <h8>Welcome<br> <span id="loggedInUser" class="text-warning"></span></h8>
+        </div>
         </nav>
       </header>
     <!-- Home Page -->
@@ -140,7 +143,7 @@
                                 <input type="password" class="form-control" id="passwd" name="passwd" placeholder="P**ssw*rd" required>
                                 <span id="passwdError" class="error"></span>
                             </div>
-                          <button type="submit" class="btn btn-warning" id="loginme">Submit</button>
+                          <button type="button" class="btn btn-warning" id="loginme" onclick="simLogin()" data-bs-toggle="modal" data-bs-dismiss="modal">Submit</button>
                           <div class="mb-3">
                             <a href="#registerModal" data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#registerModal">Reset password</a><br><br>New User?
                             <a href="#registerModal" data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#registerModal">Register</a>

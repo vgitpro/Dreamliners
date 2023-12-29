@@ -296,6 +296,26 @@ createPackage();
 createService();
 createGallery();
 
+//Login dummy
+
+function simLogin() {
+    // Simulate login process on the server side
+    const username = document.getElementById('user').value;
+    const password = document.getElementById('passwd').value;
+
+    // Simulate login process on the server side
+    if (username === 'test@user.com' && password === 'test123') {
+        // Display welcome message and hide the login form
+        //document.getElementById('loginForm').style.display = 'none';
+        alert('Welcome:'+username+' Login successful');
+        document.getElementById('welcomeMessage').style.display = 'block';
+        document.getElementById('loggedInUser').innerText = username;
+    } else {
+        alert('Invalid username or password. Try again.');
+    }
+}
+
+
 // Event listener to submit the form on button click.
 packageBookingBtn.addEventListener('click', (e) => {
     e.preventDefault();
