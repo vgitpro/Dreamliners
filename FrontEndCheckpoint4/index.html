@@ -19,46 +19,50 @@
               <img src="images/Logo/dreamlinerLogo.jpeg" alt="DreamLiners" width="60"  height="60" class="navbar-logo"/>
             </a>
             <h1 class="navbar-brand text-dark fw-bold fs-1">DreamLiners </h1>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"     aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle Navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-              <li class="nav-menu">
-                <a class="nav-link text-dark fw-bold" aria-current="page" href="#home">Home</a>
-              </li>
-              <li class="nav-menu">
-                <a class="nav-link text-dark fw-bold" href="#booking">Book</a>
-              </li>
-              <li class="nav-menu dropdown">
-                <a class="nav-link text-dark fw-bold dropdown-toggle" href="#packages" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Packages
-                </a>
-                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                  <li><a class="dropdown-item" href="#packages">USA</a></li>
-                  <li><a class="dropdown-item" href="#packages">India</a></li>
-                  <li><a class="dropdown-item" href="#packages">France</a></li>
-                  <li><a class="dropdown-item" href="#packages">Germany</a></li>
-                  <li><a class="dropdown-item" href="#packages">Amsterdam</a></li>
-                  <li><a class="dropdown-item" href="#packages">China</a></li>
-                </ul>
-              </li>
-              <li class="nav-menu">
-                <a class="nav-link text-dark fw-bold" href="#services">Services</a>
-              </li>
-              <li class="nav-menu">
-                <a class="nav-link text-dark fw-bold" href="#gallery">Gallery</a>
-              </li>
-              <li class="nav-menu">
-                <a class="nav-link text-dark fw-bold" href="#about">About</a>
-              </li>
-            </ul>
-            <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
-            <button class="btn btn-outline-warning m-2" data-bs-toggle="modal" data-bs-target="#registerModal">Register</button>
-          </div>
-          <div id="welcomeMessage" style="display: none;">
-            <h8>Welcome<br> <span id="loggedInUser" class="text-warning"></span></h8>
-        </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"     aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle Navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-menu">
+                  <a class="nav-link text-dark fw-bold" aria-current="page" href="#home">Home</a>
+                </li>
+                <li class="nav-menu">
+                  <a class="nav-link text-dark fw-bold" href="#booking">Book</a>
+                </li>
+                <li class="nav-menu dropdown">
+                  <a class="nav-link text-dark fw-bold dropdown-toggle" href="#packages" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Packages</a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="#packages">USA</a></li>
+                    <li><a class="dropdown-item" href="#packages">India</a></li>
+                    <li><a class="dropdown-item" href="#packages">France</a></li>
+                    <li><a class="dropdown-item" href="#packages">Germany</a></li>
+                    <li><a class="dropdown-item" href="#packages">Amsterdam</a></li>
+                    <li><a class="dropdown-item" href="#packages">China</a></li>
+                  </ul>
+                </li>
+                <li class="nav-menu">
+                  <a class="nav-link text-dark fw-bold" href="#services">Services</a>
+                </li>
+                <li class="nav-menu">
+                  <a class="nav-link text-dark fw-bold" href="#gallery">Gallery</a>
+                </li>
+                <li class="nav-menu">
+                  <a class="nav-link text-dark fw-bold" href="#about">About</a>
+                </li>
+              </ul>
+              <!--
+              <ul class="nav navbar-nav navbar-right">
+                <li><a href="#"><span class="glyphicon glyphicon-user"></span> Register</a></li>
+                <li><a href="#"><span class="glyphicon glyphicon-log-in"></span> Login</a></li>
+              </ul>
+              -->
+              <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+              <button class="btn btn-outline-warning m-2" data-bs-toggle="modal" data-bs-target="#registerModal">Register</button>
+            </div>
+            <div id="welcomeMessage" style="display: none;">
+              <h8>Welcome<br> <span id="loggedInUser" class="text-warning"></span></h8>
+            </div>
         </nav>
       </header>
     <!-- Home Page -->
@@ -96,7 +100,7 @@
                 </div>
                 <div class="inputElementGrp">
                   <label for="persons">Adults:</label>
-                  <input type="number" id="persons" name="persons" value="2" required>
+                  <input type="number" id="persons" name="persons" value="2" max="10" required>
                   <span id="personsError" class="error"></span>
                 </div>
 
@@ -114,7 +118,7 @@
                   
                 <div class="inputElementGrp">
                   <label for="description">Description:</label>
-                  <textarea id="description" value="" name="description" rows="5" minlength="50" maxlength="500" required></textarea>
+                  <textarea id="description" value="" name="description" rows="5" minlength="50" maxlength="200" required></textarea>
                   <span id="descriptionError" class="error"></span>
                 </div>
                   <button id="packageBookingBtn" class="btn btn-warning" type="submit">Book Now</button>
@@ -134,7 +138,7 @@
                       <form id="loginForm">
                             <div class="mb-3">
                               <label for="user" class="form-label">User ID</label>
-                              <input type="text" class="form-control" id="user" name="user" placeholder="user@email.com" required>
+                              <input type="text" class="form-control" id="user" name="user" autofocus placeholder="user@email.com" required>
                               <span id="userError" class="error"></span>
                             </div>
                             <div class="mb-3">
@@ -148,6 +152,7 @@
                             <a href="#registerModal" data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#registerModal">Register</a>
                           </div>
                         </form>
+                    </div>
                 </div>
             </div>
           </div>
